@@ -1,7 +1,7 @@
 Philosophy
 ==========
 
-This project's class structure attempts to follow [Peter Harkins'](https://push.cx) design guidelines described in RailsConf 2015 talk [What Comes After MVC](https://www.youtube.com/watch?v=uFpXKLSREQo). The terminology below follows the definitions he described.
+This project's class structure attempts to follow [Peter Harkins'](https://push.cx) design guidelines described in RailsConf 2015 talk [What Comes After MVC](https://www.youtube.com/watch?v=uFpXKLSREQo). The terminology below follows the definitions and hierarchy he described.
 
 Benefits
 --------
