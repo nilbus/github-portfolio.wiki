@@ -20,6 +20,7 @@ Having adapters in front of the API and persistence provided
 Doing most of the work below the Shells made it
 
 * easy to read and understand what is happening at a high level
+* accessible to test all but this very small part of the application without integrating with external services (network, DB)
 
 Class Overview
 ==============
