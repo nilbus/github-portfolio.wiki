@@ -16,7 +16,7 @@ Shells
 Adapters
 --------
 
-* **PortfolioStore** Persist and load Portfolio objects
+* **PortfolioStore** Persist and load Portfolio objects in the Rails cache
 * **GithubApi** Fetch data from the GitHub API, returning data structured in Value objects
 
 Entities
