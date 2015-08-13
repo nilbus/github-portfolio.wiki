@@ -1,3 +1,26 @@
+Philosophy
+==========
+
+This project's class structure attempts to follow [Peter Harkins'](https://push.cx) design guidelines described in RailsConf 2015 talk [What Comes After MVC](https://www.youtube.com/watch?v=uFpXKLSREQo). The terminology below follows the definitions he described.
+
+Benefits
+--------
+
+Storing data in Value Objects rather than ActiveRecord models allowed for
+
+* very fast integrated testing of logic associated with models, without having to involve the database
+* dead simple, single-query persistence and load of a complete portfolio record
+* separating data and associated logic into classes that make sense, without having to modify or separate from the underlying data structure
+
+Having adapters in front of the API and persistence provided
+
+* interfaces with methods that provide what the app (shells) wants to consume
+* data structured in value objects with behavior attached, so a users of the data don't have the responsibility of transforming it to fit their needs
+
+Doing most of the work below the Shells made it
+
+* easy to read and understand what is happening at a high level
+
 Class Overview
 ==============
 
