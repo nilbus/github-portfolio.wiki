@@ -1,5 +1,5 @@
-Classes and Roles
-=================
+Class Overview
+==============
 
 Role Mixins
 -----------
