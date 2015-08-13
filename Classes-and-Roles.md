@@ -28,7 +28,7 @@ Entities
 Value Objects
 -------------
 
-* **Portfolio** A presenter with convenience methods for views to access all the data needed to render a portfolio; it composes all the other value objects
+* **Portfolio** A presenter with convenience methods for views to access all the data needed to render a portfolio; it composes all the other value objects and can be serialized/deserialized
 * **ResponseObjectConverter** Factory that creates value objects from API data
 * **Comment** Comment data
 * **Commit** Commit data, with methods to derive short sha and parts of the commit message
